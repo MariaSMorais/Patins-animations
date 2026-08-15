@@ -1,4 +1,5 @@
-<img width="1920" height="1080" alt="preview-patins" src="https://github.com/user-attachments/assets/0009c3e8-0a83-491e-92db-3ba43544d302" />
+<img width="1920" height="1080" alt="preview-patins-desktop" src="https://github.com/user-attachments/assets/c5903369-a71d-4b37-a4a3-b2b11196cbc4" />
+
 
 # Snitap Patins
 
