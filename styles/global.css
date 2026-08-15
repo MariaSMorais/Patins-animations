@@ -30,11 +30,6 @@ html, button {
   font: 500 1rem/1.5 var(--ff-base);
 }
 
-/* tirar  */
-html {
-  zoom: .4;
-}
-
 h1,h2 {
   font-family: 'Syne', sans-serif;
 }
